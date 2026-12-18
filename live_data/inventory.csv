@@ -1,0 +1,13 @@
+sku,item,on_hand,unit,reorder_point,location
+PKG-001,Pallet wrap,14,rolls,40,Supplies cage A
+PKG-002,Shipping labels 4x6,31,rolls,50,Supplies cage A
+PKG-003,Corrugated cartons 12x18,220,cartons,500,Mezzanine M2
+PKG-004,Corrugated cartons 18x24,640,cartons,300,Mezzanine M2
+PKG-005,Packing tape,96,rolls,48,Supplies cage A
+PKG-006,Void fill paper,18,bundles,10,Mezzanine M1
+PKG-007,Poly mailers 10x13,1450,mailers,600,Mezzanine M1
+SAF-001,Cut-resistant gloves (large),42,pairs,24,Safety locker
+SAF-002,High-visibility vests,27,vests,15,Safety locker
+EQP-001,Pallet jack wheels,8,sets,4,Maintenance room
+EQP-002,Forklift propane tanks,6,tanks,4,Propane cage
+LBL-001,Thermal printer ribbons,12,ribbons,6,Supplies cage B

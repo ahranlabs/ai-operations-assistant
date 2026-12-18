@@ -1,0 +1,11 @@
+order_id,customer,status,lines,picked_at,location,carrier,pickup_at,note
+58201,Brightway Hardware,Shipped,4,2026-10-28 09:15,Left the building,Trillium Freight,2026-10-28 15:30,Tracking TRF-778120
+58207,Harbourline Gifts,Shipped,2,2026-10-28 13:05,Left the building,Parcel,2026-10-28 16:15,Tracking PCL-4471902
+58211,Cedar & Pine Interiors,Packed,7,2026-10-29 08:20,Pack station 1,Trillium Freight,2026-10-29 15:30,
+58214,Harbourline Gifts,Staged,6,2026-10-29 10:42,Dock 3,Trillium Freight,2026-10-29 15:30,
+58215,Cedar & Pine Interiors,Picking,3,,Aisle 14,Parcel,2026-10-29 16:15,
+58218,Lakeside Cafe Supply,Packed,5,2026-10-29 09:58,Pack station 2,Parcel,2026-10-29 16:15,
+58219,Riverbend Pharmacy,On hold,2,,Customer service hold,Parcel,,Address could not be validated
+58222,Brightway Hardware,Received,8,,Not started,Trillium Freight,2026-10-30 15:30,Received after the 2:00 PM cut-off
+58226,Summit Outdoor Co.,Received,1,,Not started,Parcel,2026-10-29 16:15,Rush order
+58230,Lakeside Cafe Supply,Received,3,,Not started,Parcel,2026-10-30 16:15,

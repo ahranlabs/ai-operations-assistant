@@ -1,0 +1,5 @@
+keyring>=25
+openpyxl>=3.1
+# The library your AI provider needs (py ai_provider.py names it; openai serves four of the
+# five choices):
+openai>=3.0

@@ -1,0 +1,39 @@
+{
+  "company": "Sample Distribution Co.",
+  "provider": "",
+  "model": "",
+  "endpoint": "",
+  "api_version": "",
+  "effort": "",
+  "prices_per_million_tokens": {},
+  "max_passages": 4,
+  "min_confidence": "medium",
+  "roles": {
+    "associate": {"label": "Associate", "access": ["all"]},
+    "supervisor": {"label": "Supervisor", "access": ["all", "supervisors"]},
+    "hr": {"label": "HR", "access": ["all", "supervisors", "hr"]}
+  },
+  "restricted": {
+    "never": ["password", "passwords", "passcode", "passcodes", "login details", "log-in details"],
+    "hr_only": ["salary", "salaries", "wage", "wages", "pay band", "pay bands", "pay rate", "pay rates",
+                "pay raise", "payroll", "payday", "pay stub", "compensation", "bonus", "bonuses",
+                "home address", "home phone", "personal phone", "personal file", "personal information",
+                "personal details", "medical leave", "medical record", "medical records", "sick note",
+                "disciplinary", "social insurance", "sin number"]
+  },
+  "restricted_messages": {
+    "never": "I can't share passwords or login details. Please ask your supervisor.",
+    "hr_only": "That is confidential HR information, so I can't share it here. Please contact HR directly."
+  },
+  "handoff_routes": {
+    "returns": "Marcus Lee, Returns Lead",
+    "shipping": "Priya Nair, Shipping Supervisor",
+    "orders": "Priya Nair, Shipping Supervisor",
+    "purchasing": "Dana Whitfield, Purchasing Manager",
+    "inventory": "Tom Okafor, Inventory Control Lead",
+    "safety": "Grace Kim, Health and Safety Coordinator",
+    "scheduling": "Alex Moreau, Operations Manager",
+    "hr": "the HR team",
+    "other": "Alex Moreau, Operations Manager"
+  }
+}
